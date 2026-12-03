@@ -1,0 +1,304 @@
+{
+ "version": "158.0.8127.88",
+ "results": [
+  {
+   "scrollW": 320,
+   "clientW": 320,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 264
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 264
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 264
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 264
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 300,
+   "h1": "28px",
+   "stacked": true,
+   "maxRight": 320,
+   "width": 320,
+   "errors": [],
+   "shot": "EVIDENCE/browser_320px.png",
+   "utc": "2026-12-03T20:08:44Z",
+   "overflow": false
+  },
+  {
+   "scrollW": 375,
+   "clientW": 375,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 319
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 319
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 319
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 319
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 355,
+   "h1": "28px",
+   "stacked": true,
+   "maxRight": 375,
+   "width": 375,
+   "errors": [],
+   "shot": "EVIDENCE/browser_375px.png",
+   "utc": "2026-12-03T20:08:44Z",
+   "overflow": false
+  },
+  {
+   "scrollW": 480,
+   "clientW": 480,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 424
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 424
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 424
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 424
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 460,
+   "h1": "28px",
+   "stacked": true,
+   "maxRight": 480,
+   "width": 480,
+   "errors": [],
+   "shot": "EVIDENCE/browser_480px.png",
+   "utc": "2026-12-03T20:08:44Z",
+   "overflow": false
+  },
+  {
+   "scrollW": 600,
+   "clientW": 600,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 532
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 532
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 532
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 532
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 580,
+   "h1": "36px",
+   "stacked": true,
+   "maxRight": 600,
+   "width": 600,
+   "errors": [],
+   "shot": "EVIDENCE/browser_600px.png",
+   "utc": "2026-12-03T20:08:44Z",
+   "overflow": false
+  },
+  {
+   "scrollW": 800,
+   "clientW": 800,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 552
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 160
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 160
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 160
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 600,
+   "h1": "36px",
+   "stacked": false,
+   "maxRight": 800,
+   "width": 800,
+   "errors": [],
+   "shot": "EVIDENCE/browser_800px.png",
+   "utc": "2026-12-03T20:08:45Z",
+   "overflow": false
+  },
+  {
+   "scrollW": 1440,
+   "clientW": 1440,
+   "imgs": [
+    {
+     "src": "IMAGE_ASSETS/logo.png",
+     "ok": true,
+     "w": 240
+    },
+    {
+     "src": "IMAGE_ASSETS/hero.png",
+     "ok": true,
+     "w": 552
+    },
+    {
+     "src": "IMAGE_ASSETS/cashflow.png",
+     "ok": true,
+     "w": 160
+    },
+    {
+     "src": "IMAGE_ASSETS/operations.png",
+     "ok": true,
+     "w": 160
+    },
+    {
+     "src": "IMAGE_ASSETS/planning.png",
+     "ok": true,
+     "w": 160
+    }
+   ],
+   "links": [
+    "CTA_PAGES/overview.html",
+    "CTA_PAGES/cashflow.html",
+    "CTA_PAGES/operations.html",
+    "CTA_PAGES/planning.html"
+   ],
+   "cont": 600,
+   "h1": "36px",
+   "stacked": false,
+   "maxRight": 1440,
+   "width": 1440,
+   "errors": [],
+   "shot": "EVIDENCE/browser_1440px.png",
+   "utc": "2026-12-03T20:08:45Z",
+   "overflow": false
+  }
+ ],
+ "links": [
+  [
+   "CTA_PAGES/overview.html",
+   true,
+   "Quarterly review"
+  ],
+  [
+   "CTA_PAGES/cashflow.html",
+   true,
+   "Cash flow clarity"
+  ],
+  [
+   "CTA_PAGES/operations.html",
+   true,
+   "Simplify daily operations"
+  ],
+  [
+   "CTA_PAGES/planning.html",
+   true,
+   "Plan the next quarter"
+  ]
+ ],
+ "bytes": 9288
+}
