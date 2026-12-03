@@ -1,6 +1,6 @@
 COMPLETION NOTE - Job YJoBaWMJ8i2uJggm8fvQ - Suresh Kumar Business Advisory HTML email
 
-GitHub repository: [PASTE YOUR PUBLIC GITHUB REPOSITORY LINK HERE]
+GitHub repository: https://github.com/Ansh135/suresh-kumar-html-emai
 
 Delivered: newsletter.html (commented, inline CSS, 600px container, media queries at 600px and 480px only), IMAGE_ASSETS/, CTA_PAGES/,
 Email_QA_Matrix.csv, Compatibility_Summary.pdf, EVIDENCE/ (screenshots and test_results.json), README.md.
